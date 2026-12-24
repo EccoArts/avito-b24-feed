@@ -947,7 +947,7 @@
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
-        <ServiceTitle>Базовый старт при покупке или продлении лицензии Битрикс24 + Маркетплейс на 1 год через нас</ServiceTitle>
+        <ServiceTitle>Базовый старт: покупка/продление Битрикс24 + Маркетплейс на год через ББП</ServiceTitle>
         <ServicePrice>0</ServicePrice>
         <ServiceStartingPrice>Нет</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
@@ -1430,7 +1430,7 @@
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
-        <ServiceTitle>Базовый запуск при покупке или продлении Битрикс24 + Маркетплейс на 1 год через нас</ServiceTitle>
+        <ServiceTitle>Базовый запуск: покупка/продление Битрикс24 + Маркетплейс на год через ББП</ServiceTitle>
         <ServicePrice>0</ServicePrice>
         <ServiceStartingPrice>Нет</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
@@ -1621,7 +1621,7 @@
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
-        <ServiceTitle>Базовый запуск при покупке или продлении Битрикс24 + Маркетплейс на 1 год через нас</ServiceTitle>
+        <ServiceTitle>Базовый запуск: покупка/продление Битрикс24 + Маркетплейс на год через ББП</ServiceTitle>
         <ServicePrice>0</ServicePrice>
         <ServiceStartingPrice>Нет</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
@@ -1830,7 +1830,7 @@
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
-        <ServiceTitle>Базовый запуск при покупке или продлении Битрикс24 + Маркетплейс на 1 год через нас</ServiceTitle>
+        <ServiceTitle>Базовый запуск: покупка/продление Битрикс24 + Маркетплейс на год через ББП</ServiceTitle>
         <ServicePrice>0</ServicePrice>
         <ServiceStartingPrice>Нет</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
