@@ -76,6 +76,7 @@
 ❤️ Добавьте объявление в избранное, чтобы не потерять.]]></Description>
     <Price>35000</Price>
     <Address>Москва</Address>
+    <GeoOnlineAttribute>Да</GeoOnlineAttribute>
     <Images>
       <Image url="https://raw.githubusercontent.com/EccoArts/avito-b24-feed/main/media/01/slide-01.png"/>
       <Image url="https://raw.githubusercontent.com/EccoArts/avito-b24-feed/main/media/01/slide-02.png"/>
@@ -288,6 +289,7 @@
 ❤️ Добавьте объявление в избранное, чтобы не потерять.]]></Description>
     <Price>99</Price>
     <Address>Москва</Address>
+    <GeoOnlineAttribute>Да</GeoOnlineAttribute>
     <Images>
       <Image url="https://raw.githubusercontent.com/EccoArts/avito-b24-feed/main/media/02/slide-01.png"/>
       <Image url="https://raw.githubusercontent.com/EccoArts/avito-b24-feed/main/media/02/slide-02.png"/>
@@ -1307,6 +1309,7 @@
 ❤️ Добавьте объявление в избранное, чтобы не потерять.]]></Description>
     <Price>3500</Price>
     <Address>Москва</Address>
+    <GeoOnlineAttribute>Да</GeoOnlineAttribute>
     <Images>
       <Image url="https://raw.githubusercontent.com/EccoArts/avito-b24-feed/main/media/07/slide-01.png"/>
       <Image url="https://raw.githubusercontent.com/EccoArts/avito-b24-feed/main/media/07/slide-02.png"/>
@@ -1890,6 +1893,7 @@
 ❤️ Добавьте объявление в избранное, чтобы не потерять.]]></Description>
     <Price>350000</Price>
     <Address>Москва</Address>
+    <GeoOnlineAttribute>Да</GeoOnlineAttribute>
     <Images>
       <Image url="https://raw.githubusercontent.com/EccoArts/avito-b24-feed/main/media/10/slide-01.png"/>
       <Image url="https://raw.githubusercontent.com/EccoArts/avito-b24-feed/main/media/10/slide-02.png"/>
